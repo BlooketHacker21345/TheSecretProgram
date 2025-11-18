@@ -1,0 +1,48 @@
+// ... existing code ...
+    100% { opacity: 0.6; }
+}
+
+#login-screen, #terminal, #main-menu, #settings-screen {
+    width: 100%;
+    max-width: 800px;
+    height: 95vh;
+// ... existing code ...
+    text-shadow: 0 0 5px var(--green);
+}
+
+#terminal, #main-menu, #settings-screen {
+    display: none; /* Hidden by default */
+}
+
+/* Custom scrollbar for terminal aesthetic */
+#login-screen::-webkit-scrollbar, #terminal::-webkit-scrollbar, #main-menu::-webkit-scrollbar, #settings-screen::-webkit-scrollbar {
+    width: 8px;
+}
+#login-screen::-webkit-scrollbar-track, #terminal::-webkit-scrollbar-track, #main-menu::-webkit-scrollbar-track, #settings-screen::-webkit-scrollbar-track {
+    background: var(--background);
+}
+#login-screen::-webkit-scrollbar-thumb, #terminal::-webkit-scrollbar-thumb, #main-menu::-webkit-scrollbar-thumb, #settings-screen::-webkit-scrollbar-thumb {
+    background-color: var(--green);
+    border: 1px solid var(--background);
+}
+
+h1, p {
+// ... existing code ...
+button:hover, button:focus {
+    background-color: var(--green);
+    color: var(--background);
+    text-shadow: none;
+}
+
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+#login-output, #output {
+    margin-top: 1.5rem;
+    white-space: pre-wrap;
+// ... existing code ...
+
